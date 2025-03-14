@@ -19,7 +19,7 @@
 <h2>Weekly-Progress</h2>
 </summary>
 <ul>
-<li><a href=""></a></li>
+<li><a href="https://github.com/JinhyeokKo/SEMS/wiki/Week-1-(2025.03.13-~-2025.03.19)">Week 1 (2025.03.13 ~ 2025.03.19)</a></li>
 <li><a href=""></a></li>
 </ul>
 </details>
