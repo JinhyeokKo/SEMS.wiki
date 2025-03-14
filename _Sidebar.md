@@ -1,7 +1,13 @@
 <h1>Project</h1>
+<details>
+<summary>
+Weekly-Progress
+</summary>
 <ul>
 <li></li>
 <li></li>
 <li></li>
 <li></li>
+<li></li>
+</details>
 </ul>
